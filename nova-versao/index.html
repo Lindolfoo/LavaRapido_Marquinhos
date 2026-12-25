@@ -38,7 +38,7 @@ img,video{max-width:100%}
 </style>
 </head>
 <body>
-<div class="tema" id="site" style="font-family: Saira, system-ui, sans-serif; color: var(--txt); background: var(--bg); min-height: 100vh">
+<div class="tema escuro" id="site" style="font-family: Saira, system-ui, sans-serif; color: var(--txt); background: var(--bg); min-height: 100vh">
 
 <header style="background: #05070B; border-bottom: 1px solid #1C2634">
   <div style="max-width: 1160px; margin: 0 auto; padding: 16px 24px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px">
@@ -356,7 +356,7 @@ img,video{max-width:100%}
     btn.setAttribute('aria-label',r); btn.title=r;
   }
   var salvo=null; try{salvo=localStorage.getItem('marquinho-tema');}catch(e){}
-  aplicar(salvo==='escuro');
+  aplicar(salvo!=='claro');
   btn.addEventListener('click',function(){
     var n=!site.classList.contains('escuro'); aplicar(n);
     try{localStorage.setItem('marquinho-tema',n?'escuro':'claro');}catch(e){}
