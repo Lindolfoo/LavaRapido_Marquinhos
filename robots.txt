@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /versao-antiga/
+Disallow: /nova-versao/
+
+Sitemap: https://marquinho.lindolfoo.com.br/sitemap.xml
